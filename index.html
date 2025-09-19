@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utós sa Relasyon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes colorCycle {
+            0% { filter: hue-rotate(0deg) saturate(1); }
+            25% { filter: hue-rotate(90deg) saturate(1.5); }
+            50% { filter: hue-rotate(180deg) saturate(2); }
+            75% { filter: hue-rotate(270deg) saturate(1.5); }
+            100% { filter: hue-rotate(360deg) saturate(1); }
+        }
+        
+        .glow-effect {
+            transition: all 0.5s ease;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        
+        .color-changing {
+            animation: colorCycle 2s infinite ease-in-out;
+        }
+        
+        .table-row:hover {
+            transform: scale(1.02);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen py-8 px-4">
+    <div class="max-w-4xl mx-auto bg-gray-800 rounded-lg shadow-xl overflow-hidden">
+        <h1 class="text-3xl font-bold text-center py-6 border-b border-gray-700">Utós sa Relasyon</h1>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full">
+                <thead class="bg-gray-700">
+                    <tr>
+                        <th class="py-3 px-4 text-left">#</th>
+                        <th class="py-3 px-4 text-left">Utós</th>
+                        <th class="py-3 px-4 text-left">Aksyon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Rule 1 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="1">
+                        <td class="py-4 px-4 font-semibold">1</td>
+                        <td class="py-4 px-4">Ayaw magkaibigan sa mga dating crush na may kasalukuyang partner o "sabit."</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/crush-sabit/80/60.jpg" alt="Dating crush na may kasalukuyang partner" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 2 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="2">
+                        <td class="py-4 px-4 font-semibold">2</td>
+                        <td class="py-4 px-4">Huwag na lang iwan ang mga ex—hanap ka na ng iba kasi ang mga nakamove-on ay may third party na.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/ex-third-party/80/60.jpg" alt="Ex na may third party" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 3 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="3">
+                        <td class="py-4 px-4 font-semibold">3</td>
+                        <td class="py-4 px-4">Kapag single ang crush, okay lang; pero kung taken, kasalanan nila 'yun—hanap ka na uli.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/single-taken/80/60.jpg" alt="Single vs Taken status" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 4 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="4">
+                        <td class="py-4 px-4 font-semibold">4</td>
+                        <td class="py-4 px-4">Ayaw sa adultery/polygamy/concubinage—magiging babaero na lang habambuhay para ang lahat ng singles ay "sakin".</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/babaero-lifestyle/80/60.jpg" alt="Babaero lifestyle concept" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 5 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="5">
+                        <td class="py-4 px-4 font-semibold">5</td>
+                        <td class="py-4 px-4">Mahal mo sila, gusto mo pa rin sila bilang higit sa kaibigan.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/unrequited-love/80/60.jpg" alt="Unrequited love feelings" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 6 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="6">
+                        <td class="py-4 px-4 font-semibold">6</td>
+                        <td class="py-4 px-4">Hindi ipagkalat sa iba kung may third wheel ex—galit ka kung balikan pa nila.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/third-wheel-ex/80/60.jpg" alt="Third wheel ex situation" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 7 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="7">
+                        <td class="py-4 px-4 font-semibold">7</td>
+                        <td class="py-4 px-4">Gamitin ang utak, hindi puso—kapag bumalik ang ex, wasakin mo sila.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/mind-over-heart/80/60.jpg" alt="Mind over heart decision" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 8 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="8">
+                        <td class="py-4 px-4 font-semibold">8</td>
+                        <td class="py-4 px-4">Damihin ang mga karelasyon para ikaw ang una sa mga party.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/social-circle/80/60.jpg" alt="Expanding social circle" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 9 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="9">
+                        <td class="py-4 px-4 font-semibold">9</td>
+                        <td class="py-4 px-4">Sa relasyon, timplahin ang utak ng friendzone—ang babae ang magdedesisyon.</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/friendzone-dynamics/80/60.jpg" alt="Friendzone dynamics" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                    
+                    <!-- Rule 10 -->
+                    <tr class="table-row border-b border-gray-700 hover:bg-gray-700 cursor-pointer" data-rule="10">
+                        <td class="py-4 px-4 font-semibold">10</td>
+                        <td class="py-4 px-4">Open relationship mas madali kaysa close relationship dahil masama ang 1:1 (tinatawag mo "tanga").</td>
+                        <td class="py-4 px-4">
+                            <img src="https://picsum.photos/seed/open-vs-closed/80/60.jpg" alt="Open vs closed relationship comparison" class="rounded-md w-20 h-15 object-cover">
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        // Color arrays for cycling
+        const colors = [
+            'text-red-400', 'text-blue-400', 'text-green-400', 
+            'text-yellow-400', 'text-purple-400', 'text-pink-400',
+            'text-indigo-400', 'text-teal-400'
+        ];
+        
+        const bgColors = [
+            'bg-red-900', 'bg-blue-900', 'bg-green-900', 
+            'bg-yellow-900', 'bg-purple-900', 'bg-pink-900',
+            'bg-indigo-900', 'bg-teal-900'
+        ];
+
+        // Audio setup
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH'; // Tagalog Philippines
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                
+                // Find available voices
+                const voices = synth.getVoices();
+                const tagalogVoice = voices.find(voice => voice.lang.includes('tl'));
+                if (tagalogVoice) {
+                    utterance.voice = tagalogVoice;
+                }
+                
+                synth.speak(utterance);
+            }
+        }
+
+        // Add click event listeners to all rows
+        document.querySelectorAll('.table-row').forEach(row => {
+            row.addEventListener('click', function() {
+                const ruleNumber = this.getAttribute('data-rule');
+                const ruleText = this.querySelector('td:nth-child(2)').textContent;
+                const imgElement = this.querySelector('img');
+                
+                // Apply color changing effect
+                this.classList.add('color-changing', 'glow-effect');
+                imgElement.classList.add('color-changing', 'glow-effect');
+                
+                // Speak the rule
+                speakText(ruleText);
+                
+                // Cycle through colors
+                let colorIndex = 0;
+                const interval = setInterval(() => {
+                    // Remove previous color classes
+                    this.className = this.className.replace(/text-\w+-\d+/g, '');
+                    imgElement.className = imgElement.className.replace(/text-\w+-\d+/g, '');
+                    
+                    // Add new color class
+                    this.classList.add(colors[colorIndex]);
+                    imgElement.classList.add(colors[colorIndex]);
+                    
+                    colorIndex = (colorIndex + 1) % colors.length;
+                }, 200);
+                
+                // Reset after 2 seconds
+                setTimeout(() => {
+                    clearInterval(interval);
+                    this.classList.remove('color-changing', 'glow-effect');
+                    imgElement.classList.remove('color-changing', 'glow-effect');
+                    this.className = this.className.replace(/text-\w+-\d+/g, '');
+                    imgElement.className = imgElement.className.replace(/text-\w+-\d+/g, '');
+                }, 2000);
+            });
+        });
+
+        // Initialize voices
+        if ('speechSynthesis' in window) {
+            speechSynthesis.onvoiceschanged = function() {
+                console.log('Voices loaded');
+            };
+        }
+    </script>
+</body>
+</html>
